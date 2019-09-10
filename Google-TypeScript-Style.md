@@ -14,3 +14,11 @@ However, after searching for reasons for not using `any` type. I began to realiz
 
 * [Avoiding the TypeScript `any` type](https://43081j.com/2019/02/typescript-avoid-using-any)
 * [Five tips I wish I knew when I started with Typescript](https://codeburst.io/five-tips-i-wish-i-knew-when-i-started-with-typescript-c9e8609029db)
+
+
+### 2.`interface` over `type`
+
+https://github.com/microsoft/TypeScript-Handbook/blob/master/pages/Advanced%20Types.md#interfaces-vs-type-aliases
+
+> Because an ideal property of software is being open to extension, you should always use an interface over a type alias if possible.
+> On the other hand, if you can't express some shape with an interface and you need to use a union or tuple type, type aliases are usually the way to go.
